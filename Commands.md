@@ -9,18 +9,18 @@
 | Flip     | Flip a coin.                       | e!flip                      |
 | Meme     | Sends a random meme.               | e!meme                      |
 | Ping     | Pong!                              | e!ping                      |
-| Pokemon  | Get information on a pokemon.      | e!pokemon <pokemon>         |
-| Random   | Replies with a random number       | e!random <LowNum> <HighNum> |
-| Reminder | Set a reminder.                    | e!reminder <time> <info>    |
-| RPS      | Play Rock Paper Scissor.           | e!rps <option>              |
-| Urban    | Get the urban dictionary of a word | e!urban <phrase>            |
+| Pokemon  | Get information on a pokemon.      | e!pokemon \<pokemon\>         |
+| Random   | Replies with a random number       | e!random \<LowNum\> \<HighNum\> |
+| Reminder | Set a reminder.                    | e!reminder \<time\> <info\>    |
+| RPS      | Play Rock Paper Scissor.           | e!rps \<option\>              |
+| Urban    | Get the urban dictionary of a word | e!urban \<phrase\>            |
 
 ## Guild
 | Command     | Description                               | Usage                               |
 |-------------|-------------------------------------------|-------------------------------------|
-| Avatar      | Displays user's avatar.                   | e!avatar [user]                     |
+| Avatar      | Displays user's avatar.                   | e!avatar \[user\]                     |
 | Dashboard   | Sends a link to your Server\'s dashboard. | e!dashboard                         |
-| Giveaway    | Run a giveaway.                           | e!giveaway <time> <prize> [channel] |
+| Giveaway    | Run a giveaway.                           | e!giveaway \<time\> \<prize\> [channel] |
 | Guildicon   | Get the server's icon.                    | e!guildicon                         |
 | Poll        | Create a poll for users to answer         | e!poll \<question\>                 |
 | Role info   | Get information on a role                 | e!role-info \<role\>                |
@@ -30,7 +30,7 @@
 ## Host
 | Command    | Description                                    | Usage                     |
 |------------|------------------------------------------------|---------------------------|
-| Addban     | Add a ban to the global ban.                   | e!addban <user> <reason>  |
+| Addban     | Add a ban to the global ban.                   | e!addban \<user\> \<reason\>  |
 | Eval       | Evaluates code.                                | e!eval \<code\>           |
 | Reload     | Reloads a command.                             | e!reload <command>        |
 | Shutdown   | Shutdowns the bot                              | e!shutdown                |
@@ -66,7 +66,7 @@
 | About    | Information about me.                                     | e!about          |
 | Help     | Sends information about all the commands that I can do.   | e!help           |
 | Invite   | Send an invite link so people can add me to their server. | e!invite         |
-| Shorturl | Creates a shorturl on the URl you sent.                   | e!shorturl <url> |
+| Shorturl | Creates a shorturl on the URl you sent.                   | e!shorturl \<url\> |
 | Status   | Gets the status of the bot.                               | e!status         |
 | Support  | Get support on the bot.                                   | e!support        |
 
@@ -93,26 +93,26 @@
 ## Music
 | Command   | Description                                | Usage                  |
 |-----------|--------------------------------------------|------------------------|
-| Bassboost | Bassboost a song.                          | e!bassboost <Number>   |
-| Forceskip | Force skip a song.                         | e!forceskip <position> |
+| Bassboost | Bassboost a song.                          | e!bassboost \<Number\>   |
+| Forceskip | Force skip a song.                         | e!forceskip \<position\> |
 | Leave     | Leave the channel.                         | e!leave                |
-| Loop      | (un)Loop the queue.                        | e!loop <song \| queue> |
+| Loop      | (un)Loop the queue.                        | e!loop \<song \| queue\> |
 | Lyrics    | Get lyrics on a song.                      | e!lyrics [lyrics]      |
 | Move here | Move the bot to a different voice channel. | e!movehere             |
 | Pause     | Pause the music.                           | e!pause                |
-| Play-file | Play a file.                               | e!play-file <file>     |
-| Play      | Play a song.                               | e!play <Song>          |
+| Play-file | Play a file.                               | e!play-file \<file\>     |
+| Play      | Play a song.                               | e!play \<Song\>          |
 | Queue     | Displays the music queue.                  | e!queue                |
-| Radio     | Play the radio.                            | e!radio <Radio>        |
-| Remove    | Remove song(s) from the queue.             | e!emove <position>     |
+| Radio     | Play the radio.                            | e!radio \<Radio\>        |
+| Remove    | Remove song(s) from the queue.             | e!emove \<position\>     |
 | Resume    | Resume the music                           | e!resume               |
-| Search    | Searches for a song.                       | e!search <Song>        |
-| Seek      | Goes to a particular time.                 | e!seek <Time>          |
+| Search    | Searches for a song.                       | e!search \<Song\>        |
+| Seek      | Goes to a particular time.                 | e!seek \<Time\>          |
 | Shuffle   | Shuffles up the queue.                     | e!shuffle              |
 | Skip      | Skip the current song.                     | e!skip                 |
-| Skipto    | Skip to a song in the queue.               | e!skipto <position>    |
+| Skipto    | Skip to a song in the queue.               | e!skipto \<position\>    |
 | Song      | Displays the current song playing.         | e!song                 |
-| Volume    | Change the volume of the song.             | e!volume <Number>      |
+| Volume    | Change the volume of the song.             | e!volume \<Number\>      |
 
 ## NSFW
 | Command | Description          | Usage   |

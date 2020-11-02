@@ -31,7 +31,7 @@
 | Command    | Description                                    | Usage                     |
 |------------|------------------------------------------------|---------------------------|
 | Addban     | Add a ban to the global ban.                   | e!addban <user> <reason>  |
-| Eval       | Evaluates code.                                | e!eval <code>             |
+| Eval       | Evaluates code.                                | e!eval \<code\>             |
 | Reload     | Reloads a command.                             | e!reload <command>        |
 | Shutdown   | Shutdowns the bot                              | e!shutdown                |
 | Suggestion | Creates a suggestion (only for support server) | e!suggestion <suggestion> |

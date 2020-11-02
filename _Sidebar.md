@@ -1,9 +1,5 @@
-dffsdfdsffds
-df
-sdfs
+Contents
+<ul>
+  <li><a href="/commands">Home</a></li>
 
-sdf
-dsfdsf
-ds
-fsdf
-dfssdf
+</ul>

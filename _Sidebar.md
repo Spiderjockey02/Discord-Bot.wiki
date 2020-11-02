@@ -16,15 +16,15 @@
 
 ## <a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Commands</a>
 <ul>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Fun">Fun</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Guild">Guild</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Host">Host</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Image">Image</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Level">Level</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Misc">Misc</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Moderation">Moderation</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Music">Music</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/NSFW">NSFW</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Searcher">Searcher</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Trivia">Trivia</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands#Fun">Fun</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands#Guild">Guild</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Host</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Image</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Level</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Misc</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Moderation</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Music</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">NSFW</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Searcher</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Trivia</a></li>
 </ul>

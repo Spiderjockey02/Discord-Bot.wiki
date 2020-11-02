@@ -18,13 +18,13 @@
 <ul>
    <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands#Fun">Fun</a></li>
    <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands#Guild">Guild</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Host</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Image</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Level</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Misc</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Moderation</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Music</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">NSFW</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Searcher</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Trivia</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands#Host">Host</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands#Image">Image</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands#Level">Level</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands#Misc">Misc</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands#Moderation">Moderation</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands#Music">Music</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands#NSFW">NSFW</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands#Searcher">Searcher</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands#Trivia">Trivia</a></li>
 </ul>

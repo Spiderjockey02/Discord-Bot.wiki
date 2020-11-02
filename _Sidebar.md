@@ -7,25 +7,25 @@
 
 ## Features
 <ul>
-   <li>Welcome</li>
-   <li>Level</li>
-   <li>Music</li>
-   <li>Moderation</li>
-   <li>Anti-raid</li>
-   <li>Server-Stats</li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Welcome">Welcome</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Level">Level</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Music">Music</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Moderation">Moderation</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Anti-Raid">Anti-raid</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Server-Stats">Server-Stats</a></li>
 </ul>
 
 ## Commands
 <ul>
-   <li>Fun</li>
-   <li>Guild</li>
-   <li>Host</li>
-   <li>Image</li>
-   <li>Level</li>
-   <li>Misc</li>
-   <li>Moderation</li>
-   <li>Music</li>
-   <li>NSFW</li>
-   <li>Searcher</li>
-   <li>Trivia</li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Fun">Fun</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Guild">Guild</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Host">Host</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Image">Image</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Level">Level</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Misc">Misc</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Moderation">Moderation</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Music">Music</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/NSFW">NSFW</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Searcher">Searcher</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Trivia">Trivia</a></li>
 </ul>

@@ -1,5 +1,4 @@
 ## Contents
-<hr>
 <ul>
   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki">Home</a></li>
   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Commands</a></li>
@@ -7,7 +6,6 @@
 </ul>
 
 ## Plugins
-<hr>
 <ul>
    <li>Welcome</li>
    <li>Level</li>

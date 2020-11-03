@@ -2,6 +2,7 @@
 <ul>
   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki">Home</a></li>
   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Setup">Setup</a></li>
+  <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/FAQ">FAQ</a></li>
 </ul>
 
 ## <a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Commands</a>

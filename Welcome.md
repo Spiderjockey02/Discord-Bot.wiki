@@ -2,7 +2,7 @@
 > Can be true of false
 
 welcomeRaidConnect:
-> Juse leave this false for now
+> Just leave this false for now
 
 welcomeMessageToggle:
 >can be true or false

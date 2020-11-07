@@ -11,9 +11,9 @@
    <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Level">Level</a></li>
    <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Music">Music</a></li>
    <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Moderation">Moderation</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Anti-Raid">Anti-raid</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Anti-Raid">Anti-Raid</a></li>
    <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Server-Stats">Server-Stats</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Server-logging">Server-logging</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Server-logging">Server-Logging</a></li>
 </ul>
 
 ## <a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Commands</a>

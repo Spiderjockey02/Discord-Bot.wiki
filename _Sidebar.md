@@ -5,6 +5,16 @@
   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/FAQ">FAQ</a></li>
 </ul>
 
+## Plugins
+<ul>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Welcome">Welcome</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Level">Level</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Music">Music</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Moderation">Moderation</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Anti-Raid">Anti-raid</a></li>
+   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Server-Stats">Server-Stats</a></li>
+</ul>
+
 ## <a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands">Commands</a>
 <ul>
    <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands#Fun">Fun</a></li>
@@ -20,12 +30,3 @@
    <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Commands#Trivia">Trivia</a></li>
 </ul>
 
-## Features
-<ul>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Welcome">Welcome</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Level">Level</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Music">Music</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Moderation">Moderation</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Anti-Raid">Anti-raid</a></li>
-   <li><a href="https://github.com/Spiderjockey02/Discord-Bot/wiki/Server-Stats">Server-Stats</a></li>
-</ul>
